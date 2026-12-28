@@ -136,7 +136,7 @@ VIRUSTOTAL_API_KEY=your_actual_virustotal_v3_api_token_here
 XPOSEDORNOT_API_KEY=your_xposedornot_data_breach_token_here
 
 # --- SOC KANAL AYARLARI ---
-TELEGRAM_BOT_TOKEN=8638671453:AAF_br_0utQzdK315ht7ZmZIg_0wosX0zVc
+TELEGRAM_BOT_TOKEN=buraya_kendi_anahtariniz
 DISCORD_WEBHOOK_URL=[https://discord.com/api/webhooks/your_id/your_token](https://discord.com/api/webhooks/your_id/your_token)
 </code></pre>
 
